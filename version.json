@@ -1,6 +1,6 @@
 {
   "name": "谱符Glyph",
-  "versionName": "2.5.0",
-  "versionCode": 205003,
-  "message": "对于安卓低版本进行了动画适配."
+  "versionName": "2.5.2",
+  "versionCode": 205021,
+  "message": "进行了全方位的优化与调整，完善了核销码的整个流程体系，引入了全新的API后端接口，同时引导界面进行了全面升级与调整."
 }
